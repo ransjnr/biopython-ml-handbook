@@ -1,0 +1,13 @@
+# Core course dependencies
+biopython>=1.83
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+matplotlib>=3.7
+
+# Deep learning (Hour 6). On Colab this is already installed.
+tensorflow>=2.15
+
+# Notebook + testing
+jupyter
+pytest>=7.0
